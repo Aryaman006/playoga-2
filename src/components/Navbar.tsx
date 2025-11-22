@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
-import { Search, Bell, User, Home, Compass, PlaySquare, TrendingUp } from "lucide-react";
+import { Search, Bell, Home, Compass, PlaySquare, TrendingUp } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { UserMenu } from "@/components/UserMenu";
 
 export const Navbar = () => {
   return (
@@ -51,11 +52,7 @@ export const Navbar = () => {
             <span className="absolute top-1 right-1 h-2 w-2 rounded-full bg-wellness-pink" />
           </Button>
 
-          <Link to="/profile">
-            <Button variant="ghost" size="icon">
-              <User className="h-5 w-5" />
-            </Button>
-          </Link>
+          <UserMenu />
         </div>
       </div>
     </nav>

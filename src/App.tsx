@@ -11,6 +11,9 @@ import Player from "./pages/Player";
 import Profile from "./pages/Profile";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
+import MyVideos from "./pages/MyVideos";
+import MyWishlist from "./pages/MyWishlist";
+import Subscriptions from "./pages/Subscriptions";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -28,6 +31,9 @@ const App = () => (
             <Route path="/video/:id" element={<VideoDetail />} />
             <Route path="/player/:id" element={<Player />} />
             <Route path="/profile" element={<Profile />} />
+            <Route path="/my-videos" element={<MyVideos />} />
+            <Route path="/my-wishlist" element={<MyWishlist />} />
+            <Route path="/subscriptions" element={<Subscriptions />} />
             <Route path="/login" element={<Login />} />
             <Route path="/signup" element={<Signup />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
