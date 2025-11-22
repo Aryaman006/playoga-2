@@ -36,7 +36,8 @@ export const UserMenu = () => {
   if (!user) {
     return (
       <Link to="/login">
-        <Button variant="default" size="sm">
+        <Button variant="default" size="sm" className="gap-2">
+          <User className="h-4 w-4" />
           Sign In
         </Button>
       </Link>
