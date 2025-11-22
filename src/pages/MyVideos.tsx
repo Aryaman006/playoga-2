@@ -33,11 +33,41 @@ const MyVideos = () => {
       <Navbar />
 
       <main className="container py-8 space-y-8">
-        <div className="space-y-2">
-          <h1 className="text-3xl font-bold">My Videos</h1>
-          <p className="text-muted-foreground">
-            Your watch history and recently viewed classes
-          </p>
+        <div className="space-y-4">
+          <div className="space-y-2">
+            <h1 className="text-3xl font-bold">My Videos</h1>
+            <p className="text-muted-foreground">
+              Your watch history and recently viewed classes
+            </p>
+          </div>
+
+          {/* Stats Cards */}
+          {!loading && videos.length > 0 && (
+            <div className="grid gap-4 md:grid-cols-3">
+              <Card className="p-4 border-none shadow-md bg-gradient-to-br from-primary/10 to-primary/5">
+                <div className="space-y-1">
+                  <p className="text-sm text-muted-foreground">Total Videos Watched</p>
+                  <p className="text-2xl font-bold">{videos.length}</p>
+                </div>
+              </Card>
+              <Card className="p-4 border-none shadow-md bg-gradient-to-br from-wellness-orange/10 to-wellness-orange/5">
+                <div className="space-y-1">
+                  <p className="text-sm text-muted-foreground">Total Time Watched</p>
+                  <p className="text-2xl font-bold">
+                    {videos.reduce((acc, v) => acc + Math.round((v.duration * v.progress) / 100), 0)} min
+                  </p>
+                </div>
+              </Card>
+              <Card className="p-4 border-none shadow-md bg-gradient-to-br from-wellness-green/10 to-wellness-green/5">
+                <div className="space-y-1">
+                  <p className="text-sm text-muted-foreground">Completion Rate</p>
+                  <p className="text-2xl font-bold">
+                    {Math.round(videos.reduce((acc, v) => acc + v.progress, 0) / videos.length)}%
+                  </p>
+                </div>
+              </Card>
+            </div>
+          )}
         </div>
 
         {loading ? (

@@ -3,19 +3,19 @@ import { Search, Bell, Home, Compass, PlaySquare, TrendingUp } from "lucide-reac
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { UserMenu } from "@/components/UserMenu";
+import playogaLogo from "@/assets/playoga-logo.png";
 
 export const Navbar = () => {
   return (
     <nav className="sticky top-0 z-50 w-full border-b bg-card/95 backdrop-blur supports-[backdrop-filter]:bg-card/60">
       <div className="container flex h-16 items-center justify-between">
         <div className="flex items-center gap-8">
-          <Link to="/" className="flex items-center gap-2">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-primary-dark">
-              <span className="text-xl font-bold text-white">P</span>
-            </div>
-            <span className="text-xl font-bold bg-gradient-to-r from-primary to-primary-dark bg-clip-text text-transparent">
-              Playoga
-            </span>
+          <Link to="/" className="flex items-center">
+            <img 
+              src={playogaLogo} 
+              alt="Playoga - Love, Inspire, Breathe" 
+              className="h-12 w-auto object-contain"
+            />
           </Link>
 
           <div className="hidden md:flex items-center gap-6">

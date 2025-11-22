@@ -10,6 +10,7 @@ import { Smartphone, Mail, Eye, EyeOff, Loader2 } from "lucide-react";
 import { toast } from "sonner";
 import { trackUTMParams } from "@/lib/utm";
 import { z } from "zod";
+import playogaLogo from "@/assets/playoga-logo.png";
 
 const loginSchema = z.object({
   email: z.string().trim().email({ message: "Invalid email address" }).max(255),
@@ -112,13 +113,12 @@ const Login = () => {
     <div className="min-h-screen bg-background flex items-center justify-center p-4">
       <div className="w-full max-w-md space-y-8 animate-fade-in">
         {/* Logo */}
-        <Link to="/" className="flex items-center justify-center gap-2">
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-primary-dark">
-            <span className="text-2xl font-bold text-white">P</span>
-          </div>
-          <span className="text-2xl font-bold bg-gradient-to-r from-primary to-primary-dark bg-clip-text text-transparent">
-            Playoga
-          </span>
+        <Link to="/" className="flex justify-center">
+          <img 
+            src={playogaLogo} 
+            alt="Playoga - Love, Inspire, Breathe" 
+            className="h-20 w-auto object-contain"
+          />
         </Link>
 
         <Card className="p-8 border-none shadow-2xl">
