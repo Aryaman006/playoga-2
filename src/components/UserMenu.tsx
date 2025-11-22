@@ -58,6 +58,36 @@ export const UserMenu = () => {
           <DropdownMenuItem asChild>
             <Link to="/login" className="cursor-pointer">
               <User className="mr-2 h-4 w-4" />
+              <span>My Profile</span>
+            </Link>
+          </DropdownMenuItem>
+          
+          <DropdownMenuItem asChild>
+            <Link to="/login" className="cursor-pointer">
+              <PlaySquare className="mr-2 h-4 w-4" />
+              <span>My Videos</span>
+            </Link>
+          </DropdownMenuItem>
+          
+          <DropdownMenuItem asChild>
+            <Link to="/login" className="cursor-pointer">
+              <Heart className="mr-2 h-4 w-4" />
+              <span>My Wishlist</span>
+            </Link>
+          </DropdownMenuItem>
+          
+          <DropdownMenuItem asChild>
+            <Link to="/login" className="cursor-pointer">
+              <CreditCard className="mr-2 h-4 w-4" />
+              <span>Subscriptions</span>
+            </Link>
+          </DropdownMenuItem>
+          
+          <DropdownMenuSeparator />
+          
+          <DropdownMenuItem asChild>
+            <Link to="/login" className="cursor-pointer font-medium">
+              <User className="mr-2 h-4 w-4" />
               <span>Sign In</span>
             </Link>
           </DropdownMenuItem>
