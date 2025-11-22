@@ -8,6 +8,11 @@ import { Navbar } from "@/components/Navbar";
 import { continueWatching, yogaCategories, mockVideos } from "@/data/mockData";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import { useState } from "react";
+import heroBeachImg from "@/assets/retreat-hero-beach.jpg";
+import instructorImg from "@/assets/retreat-instructor.jpg";
+import activitiesImg from "@/assets/retreat-activities.jpg";
+import amenitiesImg from "@/assets/retreat-amenities.jpg";
+import accommodationImg from "@/assets/retreat-accommodation.jpg";
 
 const Home = () => {
   const [email, setEmail] = useState("");
@@ -23,23 +28,27 @@ const Home = () => {
             <CarouselContent>
               {/* Slide 1: Main Hero */}
               <CarouselItem>
-                <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-gold via-accent to-bronze p-8 md:p-16 text-foreground min-h-[600px] flex items-center">
+                <div 
+                  className="relative overflow-hidden rounded-3xl p-8 md:p-16 text-foreground min-h-[600px] flex items-center bg-cover bg-center"
+                  style={{ backgroundImage: `url(${heroBeachImg})` }}
+                >
+                  <div className="absolute inset-0 bg-black/40" />
                   <div className="relative z-10 max-w-3xl mx-auto text-center space-y-6">
-                    <Badge className="bg-background/90 text-foreground border-none backdrop-blur text-lg px-6 py-2">
+                    <Badge className="bg-gold/90 text-background border-none backdrop-blur text-lg px-6 py-2">
                       🌅 TROPICAL EDGE: MALAYSIA RETREAT 🏝️
                     </Badge>
-                    <h1 className="text-5xl md:text-6xl font-bold leading-tight text-bronze">
+                    <h1 className="text-5xl md:text-6xl font-bold leading-tight text-white drop-shadow-lg">
                       Where the South China Sea Meets the Rainforest Canopy
                     </h1>
-                    <div className="bg-bronze/20 backdrop-blur-sm rounded-2xl p-6 space-y-4">
-                      <p className="text-2xl font-bold text-bronze">
+                    <div className="bg-gold/90 backdrop-blur-sm rounded-2xl p-6 space-y-4">
+                      <p className="text-2xl font-bold text-background">
                         CLAIM YOUR EARLY BIRD PRICING - SAVE $200
                       </p>
-                      <p className="text-xl text-bronze/90">
+                      <p className="text-xl text-background/90">
                         Only 12 Spots Left for January 2026
                       </p>
                     </div>
-                    <div className="flex flex-col md:flex-row gap-4 items-center justify-center text-bronze text-lg">
+                    <div className="flex flex-col md:flex-row gap-4 items-center justify-center text-white text-lg">
                       <div className="flex items-center gap-2">
                         <Calendar className="h-5 w-5" />
                         <span>January 23-27, 2026 | 5 Days / 4 Nights</span>
@@ -49,10 +58,10 @@ const Home = () => {
                         <span>Cherating Beach, Pahang, Malaysia</span>
                       </div>
                     </div>
-                    <p className="text-xl text-bronze font-semibold">
+                    <p className="text-xl text-white font-semibold drop-shadow">
                       5 Days of Transformation: Yoga • Adventure • Healing
                     </p>
-                    <p className="text-lg text-bronze/90">
+                    <p className="text-lg text-white/90 drop-shadow">
                       Ashtanga • Sound Healing • Flying Trapeze • Rock Climbing
                     </p>
                     <div className="max-w-md mx-auto space-y-3">
@@ -61,31 +70,33 @@ const Home = () => {
                         placeholder="Enter Your Email Address"
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
-                        className="bg-background/90 border-bronze text-foreground h-12 text-base"
+                        className="bg-background/90 border-gold text-foreground h-12 text-base"
                       />
-                      <p className="text-sm text-bronze/70">(We respect your privacy)</p>
-                      <Button size="lg" className="w-full bg-bronze text-background hover:bg-bronze/90 h-12">
+                      <p className="text-sm text-white/70 drop-shadow">(We respect your privacy)</p>
+                      <Button size="lg" className="w-full bg-gold text-background hover:bg-gold/90 h-12">
                         SHOW ME THE FULL EXPERIENCE
                         <ArrowRight className="ml-2 h-5 w-5" />
                       </Button>
                     </div>
                     <div className="flex flex-wrap gap-6 justify-center text-sm">
-                      <p className="text-bronze">⚡ Early Bird Ends July 31st | From $1,499</p>
-                      <p className="text-bronze">🔒 Secure Your Spot with $499 Deposit</p>
+                      <p className="text-white drop-shadow">⚡ Early Bird Ends July 31st | From $1,499</p>
+                      <p className="text-white drop-shadow">🔒 Secure Your Spot with $499 Deposit</p>
                     </div>
                   </div>
-                  <div className="absolute -right-20 -bottom-20 h-80 w-80 rounded-full bg-gold-light/30 blur-3xl" />
-                  <div className="absolute -right-40 -top-20 h-80 w-80 rounded-full bg-accent/20 blur-3xl" />
                 </div>
               </CarouselItem>
 
               {/* Slide 2: What Makes It Special */}
               <CarouselItem>
-                <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-gold via-accent to-bronze p-8 md:p-16 min-h-[600px] flex items-center">
+                <div 
+                  className="relative overflow-hidden rounded-3xl p-8 md:p-16 min-h-[600px] flex items-center bg-cover bg-center"
+                  style={{ backgroundImage: `url(${instructorImg})` }}
+                >
+                  <div className="absolute inset-0 bg-black/50" />
                   <div className="relative z-10 max-w-4xl mx-auto space-y-8">
                     <div className="text-center space-y-4">
-                      <Sparkles className="h-12 w-12 text-bronze mx-auto" />
-                      <h2 className="text-4xl md:text-5xl font-bold text-bronze">
+                      <Sparkles className="h-12 w-12 text-gold mx-auto" />
+                      <h2 className="text-4xl md:text-5xl font-bold text-white drop-shadow-lg">
                         What Makes This Retreat Special
                       </h2>
                     </div>
@@ -122,9 +133,13 @@ const Home = () => {
 
               {/* Slide 3: 5-Day Journey */}
               <CarouselItem>
-                <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-gold via-accent to-bronze p-8 md:p-16 min-h-[600px] flex items-center">
+                <div 
+                  className="relative overflow-hidden rounded-3xl p-8 md:p-16 min-h-[600px] flex items-center bg-cover bg-center"
+                  style={{ backgroundImage: `url(${activitiesImg})` }}
+                >
+                  <div className="absolute inset-0 bg-black/50" />
                   <div className="relative z-10 max-w-4xl mx-auto space-y-6">
-                    <h2 className="text-4xl md:text-5xl font-bold text-bronze text-center">
+                    <h2 className="text-4xl md:text-5xl font-bold text-white drop-shadow-lg text-center">
                       Your 5-Day Transformation Journey
                     </h2>
                     
@@ -189,9 +204,13 @@ const Home = () => {
 
               {/* Slide 4: Inclusions */}
               <CarouselItem>
-                <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-gold via-accent to-bronze p-8 md:p-16 min-h-[600px] flex items-center">
+                <div 
+                  className="relative overflow-hidden rounded-3xl p-8 md:p-16 min-h-[600px] flex items-center bg-cover bg-center"
+                  style={{ backgroundImage: `url(${amenitiesImg})` }}
+                >
+                  <div className="absolute inset-0 bg-black/50" />
                   <div className="relative z-10 max-w-4xl mx-auto space-y-6">
-                    <h2 className="text-4xl md:text-5xl font-bold text-bronze text-center">
+                    <h2 className="text-4xl md:text-5xl font-bold text-white drop-shadow-lg text-center">
                       Everything Included in Your Package
                     </h2>
                     
@@ -237,9 +256,13 @@ const Home = () => {
 
               {/* Slide 5: Pricing */}
               <CarouselItem>
-                <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-gold via-accent to-bronze p-8 md:p-16 min-h-[600px] flex items-center">
+                <div 
+                  className="relative overflow-hidden rounded-3xl p-8 md:p-16 min-h-[600px] flex items-center bg-cover bg-center"
+                  style={{ backgroundImage: `url(${accommodationImg})` }}
+                >
+                  <div className="absolute inset-0 bg-black/50" />
                   <div className="relative z-10 max-w-3xl mx-auto space-y-8">
-                    <h2 className="text-4xl md:text-5xl font-bold text-bronze text-center">
+                    <h2 className="text-4xl md:text-5xl font-bold text-white drop-shadow-lg text-center">
                       Transparent Pricing
                     </h2>
                     
@@ -277,13 +300,13 @@ const Home = () => {
                       </div>
                     </div>
                     
-                    <p className="text-center text-sm text-bronze">*Prices per person, flights not included</p>
+                    <p className="text-center text-sm text-white/90 drop-shadow">*Prices per person, flights not included</p>
                     
                     <div className="text-center space-y-3">
-                      <Button size="lg" className="bg-bronze text-background hover:bg-bronze/90 w-full md:w-auto px-12">
+                      <Button size="lg" className="bg-gold text-background hover:bg-gold/90 w-full md:w-auto px-12">
                         Reserve Your Spot Now
                       </Button>
-                      <p className="text-xs text-bronze">🔒 Secure Your Spot with $499 Deposit</p>
+                      <p className="text-xs text-white drop-shadow">🔒 Secure Your Spot with $499 Deposit</p>
                     </div>
                   </div>
                 </div>
