@@ -35,12 +35,41 @@ export const UserMenu = () => {
 
   if (!user) {
     return (
-      <Link to="/login">
-        <Button variant="default" size="sm" className="gap-2">
-          <User className="h-4 w-4" />
-          Sign In
-        </Button>
-      </Link>
+      <DropdownMenu>
+        <DropdownMenuTrigger asChild>
+          <Button variant="ghost" className="relative h-10 w-10 rounded-full">
+            <Avatar className="h-10 w-10">
+              <AvatarFallback className="bg-secondary text-foreground">
+                <User className="h-5 w-5" />
+              </AvatarFallback>
+            </Avatar>
+          </Button>
+        </DropdownMenuTrigger>
+        <DropdownMenuContent 
+          className="w-56 bg-card border-border shadow-lg z-50" 
+          align="end" 
+          forceMount
+        >
+          <DropdownMenuLabel>
+            <p className="text-sm font-medium">Welcome to Playoga</p>
+          </DropdownMenuLabel>
+          <DropdownMenuSeparator />
+          
+          <DropdownMenuItem asChild>
+            <Link to="/login" className="cursor-pointer">
+              <User className="mr-2 h-4 w-4" />
+              <span>Sign In</span>
+            </Link>
+          </DropdownMenuItem>
+          
+          <DropdownMenuItem asChild>
+            <Link to="/signup" className="cursor-pointer">
+              <User className="mr-2 h-4 w-4" />
+              <span>Sign Up</span>
+            </Link>
+          </DropdownMenuItem>
+        </DropdownMenuContent>
+      </DropdownMenu>
     );
   }
 
