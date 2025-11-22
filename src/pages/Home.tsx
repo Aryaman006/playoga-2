@@ -8,29 +8,29 @@ import { continueWatching, yogaCategories, mockVideos } from "@/data/mockData";
 
 const Home = () => {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-gradient-to-b from-background via-background to-secondary">
       <Navbar />
 
       <main className="container py-8 space-y-12">
         {/* Hero Section */}
-        <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary via-primary-dark to-purple-900 p-8 md:p-12 text-white">
+        <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-gold via-accent to-bronze p-8 md:p-12 text-foreground">
           <div className="relative z-10 max-w-2xl space-y-4">
-            <Badge className="bg-white/20 text-white border-none backdrop-blur">
+            <Badge className="bg-background/80 text-foreground border-none backdrop-blur">
               Welcome back!
             </Badge>
-            <h1 className="text-4xl md:text-5xl font-bold leading-tight">
+            <h1 className="text-4xl md:text-5xl font-bold leading-tight text-bronze">
               Find Your Inner Peace Through Yoga
             </h1>
-            <p className="text-lg text-white/90">
+            <p className="text-lg text-bronze/90">
               Explore thousands of yoga classes designed for every level. Start your wellness journey today.
             </p>
-            <Button size="lg" className="bg-white text-primary hover:bg-white/90">
+            <Button size="lg" className="bg-bronze text-background hover:bg-bronze/90">
               Start Practicing
               <ArrowRight className="ml-2 h-5 w-5" />
             </Button>
           </div>
-          <div className="absolute -right-20 -bottom-20 h-80 w-80 rounded-full bg-white/10 blur-3xl" />
-          <div className="absolute -right-40 -top-20 h-80 w-80 rounded-full bg-purple-500/20 blur-3xl" />
+          <div className="absolute -right-20 -bottom-20 h-80 w-80 rounded-full bg-gold-light/30 blur-3xl" />
+          <div className="absolute -right-40 -top-20 h-80 w-80 rounded-full bg-accent/20 blur-3xl" />
         </section>
 
         {/* Continue Watching */}
